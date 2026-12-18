@@ -3,7 +3,7 @@ email: info@oceanbestpractices.org
 description: >-
   Providing technological advances and community approaches for all ocean methods 
   to better understand and sustain our oceans.
-baseurl: "" # the subpath of your site, e.g. /project-name
+baseurl: "/oceanbestpractices-workshop-ix" # the subpath of your site, e.g. /project-name
 url: "https://oceanbestpractices.org" # Updated if a new domain is available, or keep as placeholder
 
 # Social links
